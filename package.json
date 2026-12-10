@@ -7,7 +7,7 @@
     "scanner.js": "^2.10.3"
   },
   "devDependencies": {
-    "webpack-dev-server": "^3.10.1"
+    "webpack-dev-server": "^6.1.0"
   },
   "resolutions": {
     "js-yaml": "^3.15.2",
