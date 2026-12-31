@@ -1,24 +1,24 @@
-# README
+# alastair_rails_front
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Use Ruby 3.3.14, Bundler 2.5.22, SQLite and a JavaScript runtime such as Node.js for production compression. Sprockets serves the JavaScript and CSS. There is no Yarn or Webpacker installation step.
 
-Things you may want to cover:
+## Local setup
 
-* Ruby version
+Run these commands against a local database.
 
-* System dependencies
+```sh
+bundle install
+bin/rails db:prepare
+bin/rails test
+bin/rails server
+```
 
-* Configuration
+## Upgrade checks
 
-* Database creation
+The application uses Rails 8.1 with the existing Rails 5.2 configuration defaults. Test on a fresh checkout with the new Ruby version. Build production assets locally with a temporary key.
 
-* Database initialization
+```sh
+RAILS_ENV=production SECRET_KEY_BASE_DUMMY=1 bin/rails assets:precompile
+```
 
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+Keep the real secret key and database settings outside the repository. Verify the production configuration in staging before deployment.
